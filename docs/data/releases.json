@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-11-29T07:58:53.979977+00:00",
+  "generated_at": "2026-11-29T20:57:42.465920+00:00",
   "source": "https://www.airwindows.com/feed/",
   "items": [
+    {
+      "id": "49bb18cbcbdce8eb",
+      "title": "Meltdown",
+      "link": "https://www.airwindows.com/meltdown/",
+      "guid": "https://www.airwindows.com/?p=3201",
+      "published_at": "2026-11-29T20:06:41+00:00",
+      "categories": [
+        "Dynamics",
+        "Compressors +",
+        "Zero Latency"
+      ],
+      "summary_ja": "Airwindowsのダイナミクス系の新しい公開物です。 詳細は公式説明で確認できます。",
+      "excerpt_original": "TL;DW: Meltdown is a tech demo of an insane limiter idea. Meltdown.zip (491k) standalone(AU, VST2) Meltdown in Airwindows Consolidated under ‘Dynamics’ (CLAP, AU, VST3, LV2) This is an experiment. Do not use on real music or anything important. I’m not done making a proper one, but I wanted to put something out real quick after […]",
+      "description_original": "TL;DW: Meltdown is a tech demo of an insane limiter idea. Meltdown.zip (491k) standalone(AU, VST2) Meltdown in Airwindows Consolidated under ‘Dynamics’ (CLAP, AU, VST3, LV2) This is an experiment. Do not use on real music or anything important. I’m not done making a proper one, but I wanted to put something out real quick after […]",
+      "description_ja": "TL;DW: メルトダウンは、インサンリミッタのアイデアの技術デモです。 Meltdown.zip (491k) スタンドアロン(AU、VST2) エアウィンドーのメルトダウン ダイナミクス(CLAP、AU、VST3、LV2) 実験です。 実際の音楽や重要なことは使用しないでください。 私は適切なものを作るつもりはありませんが、私は後に何かを実際の速さを出してみたい [...]"
+    },
     {
       "id": "7265f84249871cc2",
       "title": "WoodenChest",
@@ -53,25 +69,6 @@
       "excerpt_original": "TL;DW: Weave is a fancy overdrive with a good texture. Weave.zip (515k) standalone(AU, VST2) Weave in Airwindows Consolidated under ‘Saturation’ (CLAP, AU, VST3, LV2) There’s been a lineage of Airwindows custom overdrives. The most basic overdrive is based on the sin() function, and that’ll get you the softest, fattest distortion where harmonics are added one […]",
       "description_original": "TL;DW: Weave is a fancy overdrive with a good texture. Weave.zip (515k) standalone(AU, VST2) Weave in Airwindows Consolidated under ‘Saturation’ (CLAP, AU, VST3, LV2) There’s been a lineage of Airwindows custom overdrives. The most basic overdrive is based on the sin() function, and that’ll get you the softest, fattest distortion where harmonics are added one […]",
       "description_ja": "TL;DW: 織りは、良いテクスチャで豪華なオーバードライブです。 Weave.zip (515k) スタンドアローン(AU、VST2) エアウィンドワーズ 連結下「飽和」 (CLAP、AU、VST3、LV2) Airwindowsのカスタムオーバードライブのリネンはありました。 最も基本的なオーバードライブは、sin() 関数に基づいており、それはあなたに最も柔らかく、調和が加えられた脂肪の歪みを得るでしょう[...]"
-    },
-    {
-      "id": "339b353b4b29a223",
-      "title": "PunchyDeluxe",
-      "link": "https://www.airwindows.com/punchydeluxe/",
-      "guid": "https://www.airwindows.com/?p=3181",
-      "published_at": "2026-11-01T20:15:55+00:00",
-      "categories": [
-        "Amp Sims",
-        "Innovative",
-        "EQ",
-        "GetSampleRate",
-        "Nonlinear",
-        "Zero Latency"
-      ],
-      "summary_ja": "Airwindowsのアンプシミュレーション系の新しい公開物です。 ギター／アンプ用途と関係するタイプとして見ると分かりやすそうです。 詳細は公式説明で確認できます。",
-      "excerpt_original": "TL;DW: PunchyDeluxe is a smoother form of PointyDeluxe. PunchyDeluxe.zip (537k) standalone(AU, VST2) PunchyDeluxe in Airwindows Consolidated under ‘Amp Sims’ (CLAP, AU, VST3, LV2) As demonstrated when demoing Echojam: when I couldn’t use a real guitar DI or amp, I reached for an unreleased plugin. PunchyDeluxe is basically just like PointyDeluxe, except there’s just a little […]",
-      "description_original": "TL;DW: PunchyDeluxe is a smoother form of PointyDeluxe. PunchyDeluxe.zip (537k) standalone(AU, VST2) PunchyDeluxe in Airwindows Consolidated under ‘Amp Sims’ (CLAP, AU, VST3, LV2) As demonstrated when demoing Echojam: when I couldn’t use a real guitar DI or amp, I reached for an unreleased plugin. PunchyDeluxe is basically just like PointyDeluxe, except there’s just a little […]",
-      "description_ja": "TL;DW:PonkyDeluxeはPotyDeluxeのより滑らかな形態です。 PunchyDeluxe.zip (537k) スタンドアロン(AU, VST2) Airwindows の連結で ‘Amp Sims’ (CLAP, AU, VST3, LV2) Echojam をデモするときに実証したように: 実際のギター DI や amp を使用できなかったとき、未発表のプラグインに辿り着く。 PunchyDeluxe は、基本的には PointyDeluxe と同じです。, ちょうど少しだけありますが [...]"
     }
   ]
 }
