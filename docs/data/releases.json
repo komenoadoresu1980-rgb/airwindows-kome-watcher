@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-06T08:16:49.690397+00:00",
+  "generated_at": "2026-12-06T20:57:57.382001+00:00",
   "source": "https://www.airwindows.com/feed/",
   "items": [
+    {
+      "id": "c74bab9555bdd077",
+      "title": "BezEQ4",
+      "link": "https://www.airwindows.com/bezeq4/",
+      "guid": "https://www.airwindows.com/?p=3205",
+      "published_at": "2026-12-06T20:30:13+00:00",
+      "categories": [
+        "Filter",
+        "EQ",
+        "GetSampleRate",
+        "Nonlinear",
+        "Undersampling",
+        "Zero Latency"
+      ],
+      "summary_ja": "Airwindowsのフィルター／EQ系の新しい公開物です。 EQ／フィルター系、コンソール／バス処理系として見ると分かりやすそうです。 詳細は公式説明で確認できます。",
+      "excerpt_original": "TL;DW: BezEQ4 is the EQ out of ConsoleX3 as standalone. BezEQ4.zip (521k) standalone(AU, VST2) BezEQ4 in Airwindows Consolidated under ‘Filter’ (CLAP, AU, VST3, LV2) Now in standalone form, BezEQ4 is the EQ out of ConsoleX3. the one made to be more natural-sounding than the intense tone-shaping ability of ConsoleX2. It’s basically an added layer of […]",
+      "description_original": "TL;DW: BezEQ4 is the EQ out of ConsoleX3 as standalone. BezEQ4.zip (521k) standalone(AU, VST2) BezEQ4 in Airwindows Consolidated under ‘Filter’ (CLAP, AU, VST3, LV2) Now in standalone form, BezEQ4 is the EQ out of ConsoleX3. the one made to be more natural-sounding than the intense tone-shaping ability of ConsoleX2. It’s basically an added layer of […]",
+      "description_ja": "TL;DW: BezEQ4は、スタンドアローンとしてConsoleX3のEQです。 BezEQ4.zip(521k)スタンドアローン(AU、VST2) BezEQ4 in Airwindows の連結は「Filter」(CLAP、AU、VST3、LV2) スタンドアローンフォームで、BezEQ4はConsoleX3のEQです。 ConsoleX2の強烈なトーンシェーピング能力よりも、より自然に音を立てることにしたもの。 基本的には追加層の [...]"
+    },
     {
       "id": "49bb18cbcbdce8eb",
       "title": "Meltdown",
@@ -53,22 +72,6 @@
       "excerpt_original": "TL;DW: PunchyDeluxe2 is more useable PunchyDeluxe. PunchyDeluxe2.zip (542k) standalone(AU, VST2) PunchyDeluxe2 in Airwindows Consolidated under ‘Amp Sims’ (CLAP, AU, VST3, LV2) No more fiddling with little sliders unless you actually want to! PunchyDeluxe2 is hot on the heels of PunchyDeluxe, because I found some stuff to do that made it a lot better. Instead of […]",
       "description_original": "TL;DW: PunchyDeluxe2 is more useable PunchyDeluxe. PunchyDeluxe2.zip (542k) standalone(AU, VST2) PunchyDeluxe2 in Airwindows Consolidated under ‘Amp Sims’ (CLAP, AU, VST3, LV2) No more fiddling with little sliders unless you actually want to! PunchyDeluxe2 is hot on the heels of PunchyDeluxe, because I found some stuff to do that made it a lot better. Instead of […]",
       "description_ja": "TL;DW: PunchyDeluxe2は、より有用なPunyDeluxeです。 PunchyDeluxe2.zip (542k) standalone(AU、VST2) Airwindowsの連結で「Amp Sims」(CLAP、AU、VST3、LV2) 実際に欲しいとしないと、小さなスライダでこれ以上のフィッドリングはありません! PunchyDeluxe2はPunkyDeluxeのヒールに熱く、それを作るためにいくつかのものがよりよくなることがわかりました。 [...]の代わりに"
-    },
-    {
-      "id": "9d2502e10434a3a4",
-      "title": "Weave",
-      "link": "https://www.airwindows.com/weave/",
-      "guid": "https://www.airwindows.com/?p=3184",
-      "published_at": "2026-11-08T21:11:23+00:00",
-      "categories": [
-        "Saturation",
-        "Nonlinear",
-        "Zero Latency"
-      ],
-      "summary_ja": "Airwindowsのサチュレーション系の新しい公開物です。 歪み・サチュレーション系として見ると分かりやすそうです。 詳細は公式説明で確認できます。",
-      "excerpt_original": "TL;DW: Weave is a fancy overdrive with a good texture. Weave.zip (515k) standalone(AU, VST2) Weave in Airwindows Consolidated under ‘Saturation’ (CLAP, AU, VST3, LV2) There’s been a lineage of Airwindows custom overdrives. The most basic overdrive is based on the sin() function, and that’ll get you the softest, fattest distortion where harmonics are added one […]",
-      "description_original": "TL;DW: Weave is a fancy overdrive with a good texture. Weave.zip (515k) standalone(AU, VST2) Weave in Airwindows Consolidated under ‘Saturation’ (CLAP, AU, VST3, LV2) There’s been a lineage of Airwindows custom overdrives. The most basic overdrive is based on the sin() function, and that’ll get you the softest, fattest distortion where harmonics are added one […]",
-      "description_ja": "TL;DW: 織りは、良いテクスチャで豪華なオーバードライブです。 Weave.zip (515k) スタンドアローン(AU、VST2) エアウィンドワーズ 連結下「飽和」 (CLAP、AU、VST3、LV2) Airwindowsのカスタムオーバードライブのリネンはありました。 最も基本的なオーバードライブは、sin() 関数に基づいており、それはあなたに最も柔らかく、調和が加えられた脂肪の歪みを得るでしょう[...]"
     }
   ]
 }
