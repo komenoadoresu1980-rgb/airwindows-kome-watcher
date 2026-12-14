@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-13T04:55:55.883085+00:00",
+  "generated_at": "2026-12-14T03:59:44.744535+00:00",
   "source": "https://www.airwindows.com/feed/",
   "items": [
+    {
+      "id": "3d5ce46661724809",
+      "title": "PurestConsole4",
+      "link": "https://www.airwindows.com/purestconsole4/",
+      "guid": "https://www.airwindows.com/?p=3208",
+      "published_at": "2026-12-13T22:37:38+00:00",
+      "categories": [
+        "Consoles",
+        "Consoles +",
+        "Nonlinear",
+        "Zero Latency"
+      ],
+      "summary_ja": "Airwindowsのコンソール／ミックスバス系の新しい公開物です。 歪み・サチュレーション系、コンソール／バス処理系として見ると分かりやすそうです。 詳細は公式説明で確認できます。",
+      "excerpt_original": "TL;DW: PurestConsole4 is the essence of Airwindows Console. PurestConsole4.zip (717k) standalone(AU, VST2) PurestConsole4 in Airwindows Consolidated under ‘Consoles’ (CLAP, AU, VST3, LV2) How do you improve the simplest possible form of Console, a simple sin()/asin() pair that predistorts, then undistorts, each channel so the sounds come out unaltered (not even aliasing!) but the way they […]",
+      "description_original": "TL;DW: PurestConsole4 is the essence of Airwindows Console. PurestConsole4.zip (717k) standalone(AU, VST2) PurestConsole4 in Airwindows Consolidated under ‘Consoles’ (CLAP, AU, VST3, LV2) How do you improve the simplest possible form of Console, a simple sin()/asin() pair that predistorts, then undistorts, each channel so the sounds come out unaltered (not even aliasing!) but the way they […]",
+      "description_ja": "TL;DW:PurestConsole4はAirwindowsコンソールの本質です。 PurestConsole4.zip (717k) スタンドアロン(AU、VST2) Airwindows のPurestConsole4 は、Consoles(CLAP、AU、VST3、LV2) どのようにして、最も単純なScons()/asin() のペアで、そのプレディストート、その後、ウンストソート、各チャネルは、音が非調整されるようになります(ただし、aliasaliaing) 彼らは[...]"
+    },
     {
       "id": "c74bab9555bdd077",
       "title": "BezEQ4",
@@ -54,24 +71,6 @@
       "excerpt_original": "TL;DW: WoodenChest is like a slightly larger reverb for converting DI to acoustic. WoodenChest.zip (562k) standalone(AU, VST2) WoodenChest in Airwindows Consolidated under ‘Tone Color’ (CLAP, AU, VST3, LV2) The request was for a plugin like WoodenBox to improve the sound of an upright bass, presumably recorded without enough oomph, perhaps through a piezo bridge pickup. […]",
       "description_original": "TL;DW: WoodenChest is like a slightly larger reverb for converting DI to acoustic. WoodenChest.zip (562k) standalone(AU, VST2) WoodenChest in Airwindows Consolidated under ‘Tone Color’ (CLAP, AU, VST3, LV2) The request was for a plugin like WoodenBox to improve the sound of an upright bass, presumably recorded without enough oomph, perhaps through a piezo bridge pickup. […]",
       "description_ja": "TL;DW: ウッドチェストは、DIを音響に変換するための少し大きなリバーブのようなものです。 WoodChest.zip (562k) スタンドアロン(AU、VST2) エアウィンドウズの連結で「トーンカラー」(CLAP、AU、VST3、LV2) 木箱のような要求のプラグインは、おそらくピエゾ橋ピックアップを介して、おそらく十分なoomphなしで予期的に記録された直立した低音の音の音を改善するために木箱のようなものです。 [...]"
-    },
-    {
-      "id": "f3725a8a75fcc183",
-      "title": "PunchyDeluxe2",
-      "link": "https://www.airwindows.com/punchydeluxe2/",
-      "guid": "https://www.airwindows.com/?p=3191",
-      "published_at": "2026-11-15T20:14:25+00:00",
-      "categories": [
-        "Amp Sims",
-        "EQ",
-        "GetSampleRate",
-        "Nonlinear",
-        "Zero Latency"
-      ],
-      "summary_ja": "Airwindowsのアンプシミュレーション系の新しい公開物です。 ギター／アンプ用途と関係するタイプとして見ると分かりやすそうです。 詳細は公式説明で確認できます。",
-      "excerpt_original": "TL;DW: PunchyDeluxe2 is more useable PunchyDeluxe. PunchyDeluxe2.zip (542k) standalone(AU, VST2) PunchyDeluxe2 in Airwindows Consolidated under ‘Amp Sims’ (CLAP, AU, VST3, LV2) No more fiddling with little sliders unless you actually want to! PunchyDeluxe2 is hot on the heels of PunchyDeluxe, because I found some stuff to do that made it a lot better. Instead of […]",
-      "description_original": "TL;DW: PunchyDeluxe2 is more useable PunchyDeluxe. PunchyDeluxe2.zip (542k) standalone(AU, VST2) PunchyDeluxe2 in Airwindows Consolidated under ‘Amp Sims’ (CLAP, AU, VST3, LV2) No more fiddling with little sliders unless you actually want to! PunchyDeluxe2 is hot on the heels of PunchyDeluxe, because I found some stuff to do that made it a lot better. Instead of […]",
-      "description_ja": "TL;DW: PunchyDeluxe2は、より有用なPunyDeluxeです。 PunchyDeluxe2.zip (542k) standalone(AU、VST2) Airwindowsの連結で「Amp Sims」(CLAP、AU、VST3、LV2) 実際に欲しいとしないと、小さなスライダでこれ以上のフィッドリングはありません! PunchyDeluxe2はPunkyDeluxeのヒールに熱く、それを作るためにいくつかのものがよりよくなることがわかりました。 [...]の代わりに"
     }
   ]
 }
