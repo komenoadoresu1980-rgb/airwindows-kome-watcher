@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-20T17:30:25.670080+00:00",
+  "generated_at": "2026-12-21T06:26:36.726605+00:00",
   "source": "https://www.airwindows.com/feed/",
   "items": [
+    {
+      "id": "f37a61231fff6783",
+      "title": "TapeDustFix",
+      "link": "https://www.airwindows.com/tapedustfix/",
+      "guid": "https://www.airwindows.com/?p=3212",
+      "published_at": "2026-12-20T23:10:50+00:00",
+      "categories": [
+        "Noise",
+        "Zero Latency"
+      ],
+      "summary_ja": "Airwindowsのノイズ／テクスチャ系の新しい公開物です。 テープ的な質感や揺れを扱うタイプ、EQ／フィルター系として見ると分かりやすそうです。 詳細は公式説明で確認できます。",
+      "excerpt_original": "TL;DW: TapeDustFix fixes a special treble-erode noise, a ‘slew noise’ plugin. TapeDustFix.zip (508k) standalone(AU, VST2) TapeDustFix in Airwindows Consolidated under ‘Noise’ (CLAP, AU, VST3, LV2) TapeDustFix is a slew noise plugin. What that means is, the noise ONLY hits high frequencies or anywhere the signal’s moving rapidly (there’s a teeny bit of other noise added […]",
+      "description_original": "TL;DW: TapeDustFix fixes a special treble-erode noise, a ‘slew noise’ plugin. TapeDustFix.zip (508k) standalone(AU, VST2) TapeDustFix in Airwindows Consolidated under ‘Noise’ (CLAP, AU, VST3, LV2) TapeDustFix is a slew noise plugin. What that means is, the noise ONLY hits high frequencies or anywhere the signal’s moving rapidly (there’s a teeny bit of other noise added […]",
+      "description_ja": ""
+    },
     {
       "id": "3d5ce46661724809",
       "title": "PurestConsole4",
@@ -53,24 +68,6 @@
       "excerpt_original": "TL;DW: Meltdown is a tech demo of an insane limiter idea. Meltdown.zip (491k) standalone(AU, VST2) Meltdown in Airwindows Consolidated under ‘Dynamics’ (CLAP, AU, VST3, LV2) This is an experiment. Do not use on real music or anything important. I’m not done making a proper one, but I wanted to put something out real quick after […]",
       "description_original": "TL;DW: Meltdown is a tech demo of an insane limiter idea. Meltdown.zip (491k) standalone(AU, VST2) Meltdown in Airwindows Consolidated under ‘Dynamics’ (CLAP, AU, VST3, LV2) This is an experiment. Do not use on real music or anything important. I’m not done making a proper one, but I wanted to put something out real quick after […]",
       "description_ja": "TL;DW: メルトダウンは、インサンリミッタのアイデアの技術デモです。 Meltdown.zip (491k) スタンドアロン(AU、VST2) エアウィンドーのメルトダウン ダイナミクス(CLAP、AU、VST3、LV2) 実験です。 実際の音楽や重要なことは使用しないでください。 私は適切なものを作るつもりはありませんが、私は後に何かを実際の速さを出してみたい [...]"
-    },
-    {
-      "id": "7265f84249871cc2",
-      "title": "WoodenChest",
-      "link": "https://www.airwindows.com/woodenchest/",
-      "guid": "https://www.airwindows.com/?p=3195",
-      "published_at": "2026-11-22T23:18:08+00:00",
-      "categories": [
-        "Tone Color",
-        "GetSampleRate",
-        "Reverb +",
-        "Undersampling",
-        "Zero Latency"
-      ],
-      "summary_ja": "Airwindowsの音色・カラー付け系の新しい公開物です。 空間・残響を扱うタイプ、低域の質感や量感に関係するタイプとして見ると分かりやすそうです。 詳細は公式説明で確認できます。",
-      "excerpt_original": "TL;DW: WoodenChest is like a slightly larger reverb for converting DI to acoustic. WoodenChest.zip (562k) standalone(AU, VST2) WoodenChest in Airwindows Consolidated under ‘Tone Color’ (CLAP, AU, VST3, LV2) The request was for a plugin like WoodenBox to improve the sound of an upright bass, presumably recorded without enough oomph, perhaps through a piezo bridge pickup. […]",
-      "description_original": "TL;DW: WoodenChest is like a slightly larger reverb for converting DI to acoustic. WoodenChest.zip (562k) standalone(AU, VST2) WoodenChest in Airwindows Consolidated under ‘Tone Color’ (CLAP, AU, VST3, LV2) The request was for a plugin like WoodenBox to improve the sound of an upright bass, presumably recorded without enough oomph, perhaps through a piezo bridge pickup. […]",
-      "description_ja": "TL;DW: ウッドチェストは、DIを音響に変換するための少し大きなリバーブのようなものです。 WoodChest.zip (562k) スタンドアロン(AU、VST2) エアウィンドウズの連結で「トーンカラー」(CLAP、AU、VST3、LV2) 木箱のような要求のプラグインは、おそらくピエゾ橋ピックアップを介して、おそらく十分なoomphなしで予期的に記録された直立した低音の音の音を改善するために木箱のようなものです。 [...]"
     }
   ]
 }
