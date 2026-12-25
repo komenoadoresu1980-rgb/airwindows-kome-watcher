@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-25T07:03:02.571194+00:00",
+  "generated_at": "2026-12-25T19:03:58.779027+00:00",
   "source": "https://www.airwindows.com/feed/",
   "items": [
+    {
+      "id": "6246e81b01797cf8",
+      "title": "ConsoleR is Retro!",
+      "link": "https://www.airwindows.com/consoler-is-retro/",
+      "guid": "https://www.airwindows.com/?p=3215",
+      "published_at": "2026-12-25T14:03:21+00:00",
+      "categories": [
+        "Consoles",
+        "Compressors +",
+        "Consoles +",
+        "EQ",
+        "GetSampleRate",
+        "Nonlinear",
+        "Zero Latency"
+      ],
+      "summary_ja": "Airwindowsのコンソール／ミックスバス系の新しい公開物です。 コンソール／バス処理系として見ると分かりやすそうです。 詳細は公式説明で確認できます。",
+      "excerpt_original": "To get ConsoleR as seen in the video, go here: https://github.com/airwindows/ConsoleR/releases If you would like the standalone, no-GUI versions such as for Raspberry Pi, I have those too! ConsoleR.zip (824k) standalone(AU, VST2) If you mean to use the GUI version, don’t install the Audio Unit from this, the installer for the GUI version doesn’t want […]",
+      "description_original": "To get ConsoleR as seen in the video, go here: https://github.com/airwindows/ConsoleR/releases If you would like the standalone, no-GUI versions such as for Raspberry Pi, I have those too! ConsoleR.zip (824k) standalone(AU, VST2) If you mean to use the GUI version, don’t install the Audio Unit from this, the installer for the GUI version doesn’t want […]",
+      "description_ja": ""
+    },
     {
       "id": "f37a61231fff6783",
       "title": "TapeDustFix",
@@ -52,22 +72,6 @@
       "excerpt_original": "TL;DW: BezEQ4 is the EQ out of ConsoleX3 as standalone. BezEQ4.zip (521k) standalone(AU, VST2) BezEQ4 in Airwindows Consolidated under ‘Filter’ (CLAP, AU, VST3, LV2) Now in standalone form, BezEQ4 is the EQ out of ConsoleX3. the one made to be more natural-sounding than the intense tone-shaping ability of ConsoleX2. It’s basically an added layer of […]",
       "description_original": "TL;DW: BezEQ4 is the EQ out of ConsoleX3 as standalone. BezEQ4.zip (521k) standalone(AU, VST2) BezEQ4 in Airwindows Consolidated under ‘Filter’ (CLAP, AU, VST3, LV2) Now in standalone form, BezEQ4 is the EQ out of ConsoleX3. the one made to be more natural-sounding than the intense tone-shaping ability of ConsoleX2. It’s basically an added layer of […]",
       "description_ja": "TL;DW: BezEQ4は、スタンドアローンとしてConsoleX3のEQです。 BezEQ4.zip(521k)スタンドアローン(AU、VST2) BezEQ4 in Airwindows の連結は「Filter」(CLAP、AU、VST3、LV2) スタンドアローンフォームで、BezEQ4はConsoleX3のEQです。 ConsoleX2の強烈なトーンシェーピング能力よりも、より自然に音を立てることにしたもの。 基本的には追加層の [...]"
-    },
-    {
-      "id": "49bb18cbcbdce8eb",
-      "title": "Meltdown",
-      "link": "https://www.airwindows.com/meltdown/",
-      "guid": "https://www.airwindows.com/?p=3201",
-      "published_at": "2026-11-29T20:06:41+00:00",
-      "categories": [
-        "Dynamics",
-        "Compressors +",
-        "Zero Latency"
-      ],
-      "summary_ja": "Airwindowsのダイナミクス系の新しい公開物です。 詳細は公式説明で確認できます。",
-      "excerpt_original": "TL;DW: Meltdown is a tech demo of an insane limiter idea. Meltdown.zip (491k) standalone(AU, VST2) Meltdown in Airwindows Consolidated under ‘Dynamics’ (CLAP, AU, VST3, LV2) This is an experiment. Do not use on real music or anything important. I’m not done making a proper one, but I wanted to put something out real quick after […]",
-      "description_original": "TL;DW: Meltdown is a tech demo of an insane limiter idea. Meltdown.zip (491k) standalone(AU, VST2) Meltdown in Airwindows Consolidated under ‘Dynamics’ (CLAP, AU, VST3, LV2) This is an experiment. Do not use on real music or anything important. I’m not done making a proper one, but I wanted to put something out real quick after […]",
-      "description_ja": "TL;DW: メルトダウンは、インサンリミッタのアイデアの技術デモです。 Meltdown.zip (491k) スタンドアロン(AU、VST2) エアウィンドーのメルトダウン ダイナミクス(CLAP、AU、VST3、LV2) 実験です。 実際の音楽や重要なことは使用しないでください。 私は適切なものを作るつもりはありませんが、私は後に何かを実際の速さを出してみたい [...]"
     }
   ]
 }
